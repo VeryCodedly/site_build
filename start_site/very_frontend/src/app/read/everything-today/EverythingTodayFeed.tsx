@@ -78,8 +78,7 @@ export default function EverythingTodayFeed({ initialData }: Props) {
     const groupedEntries = groupEntries(entries);
 
     return (
-        <main className="mx-auto w-full max-w-5xl px-8 py-24 lg:px-4">
-
+        <main className="mx-auto w-full max-w-5xl xl:max-w-6xl px-8 py-24 lg:px-4">
             <header className="mb-10">
                 <p className="text-[10px] tracking-[0.2em] uppercase mb-5">
                     <Link href={"/"} className="text-gray-600">VeryCodedly</Link>

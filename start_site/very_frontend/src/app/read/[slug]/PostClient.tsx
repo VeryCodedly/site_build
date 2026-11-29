@@ -39,7 +39,7 @@ export default function PostClient({ post, related, trending }: PostClientProps)
                 initial={{ opacity: 0, x: -20 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.3 }}
-                className="max-w-6xl mx-auto mb-6"
+                className="max-w-full mx-auto mb-6"
             >
                 <Link
                     href="/read"
@@ -50,7 +50,7 @@ export default function PostClient({ post, related, trending }: PostClientProps)
                 </Link>
             </motion.div>
 
-            <section className="max-w-4xl mx-auto pb-10">
+            <section className="max-w-4xl xl:max-w-6xl mx-auto pb-10">
                 <PostContent post={post} contentJson={contentJson} />
                 <RelatedPostsSection posts={related} trending={trending} name={post.subcategory?.name} />
             </section>

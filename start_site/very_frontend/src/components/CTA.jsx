@@ -31,8 +31,8 @@ export default function CTA() {
   }, [startTyping]);
 
   return (
-    <section className="relative min-h-screen bg-gradient-to-b from-black to-zinc-950/40 text-white pt-16 pb-32 px-6 lg:px-16 overflow-hidden">
-      <div className="max-w-7xl mx-auto">
+    <section className="relative min-h-[70vh] bg-gradient-to-b from-black to-zinc-950/40 text-white pt-16 pb-32 px-6 lg:px-16 overflow-hidden">
+      <div className="relative max-w-7xl mx-auto">
 
         {/* Terminal FIRST on small screens */}
         <div className="lg:hidden flex justify-center mb-18">
@@ -92,7 +92,7 @@ export default function CTA() {
         </div>
 
         {/* DESKTOP TERMINAL (left side) */}
-        <div className="absolute left-8 top-12 bottom-12 w-[500px] hidden lg:block">
+        <div className="absolute left-[-28px] top-12 bottom-12 w-[500px] hidden lg:block">
           <div className="relative w-full h-full flex items-center">
             <div className="relative w-full max-w-md ml-10 bg-zinc-900/30 backdrop-blur-sm border border-zinc-800 rounded-2xl shadow-2xl overflow-hidden">
               <div className="flex items-center gap-1.5 px-4 py-3 bg-zinc-900/70 border-b border-zinc-800">

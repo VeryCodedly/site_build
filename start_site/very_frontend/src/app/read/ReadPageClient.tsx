@@ -178,7 +178,7 @@ export default function ReadPageClient({ initialData, techData, everythingData }
       </section>
 
       {/* POSTS SECTION */}
-      <div id="posts" className="relative max-w-6xl mx-auto py-20 px-6 sm:px-8">
+      <div id="posts" className="relative max-w-6xl xl:max-w-7xl mx-auto py-20 px-6 sm:px-8">
         <Motion.h2
           className="text-4xl sm:text-5xl font-bold mb-6 text-center text-white/90"
           initial={{ opacity: 0, y: 20 }}

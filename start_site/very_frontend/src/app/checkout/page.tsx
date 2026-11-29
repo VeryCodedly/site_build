@@ -448,11 +448,11 @@ export default function CheckoutPage() {
   }
 
   return (
-    <section className="relative min-h-screen pt-10 pb-30 px-4 sm:px-6 bg-gradient-to-b from-black to-zinc-950/50">
+    <section className="relative min-h-screen pt-4 pb-30 bg-gradient-to-b from-black to-zinc-950/50">
       <div className="absolute inset-0 bg-[url('/images/bg-1.webp')] bg-center bg-cover opacity-60 pointer-events-none"></div>
 
       <div className="sticky top-0 z-50 mb-3 border-b border-lime-400/10 bg-black/70 backdrop-blur-xl">
-        <div className="max-w-7xl mx-auto px-4 py-2 flex items-center justify-center gap-2 text-xs md:text-sm">
+        <div className="mx-auto px-4 py-2 flex items-center justify-center gap-2 text-xs md:text-sm">
           
           <span className="w-2 h-2 rounded-full bg-lime-400 animate-pulse" />
           
@@ -463,13 +463,13 @@ export default function CheckoutPage() {
         </div>
       </div>
 
-      <Motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.3 }} className="max-w-6xl mx-auto mb-6 relative z-10">
-        <Link href="/merch" className="inline-flex items-center gap-2 text-lime-400 hover:text-white active:text-white active:scale-60 transition-all duration-300 group">
+      <Motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.3 }} className="mx-auto mb-6 relative z-10">
+        <Link href="/merch" className="inline-flex items-center pl-6 py-4 gap-2 text-lime-400 hover:text-white active:text-white active:scale-60 transition-all duration-300 group">
           <FontAwesomeIcon icon={faArrowLeft} size="lg" />
         </Link>
       </Motion.div>
 
-      <div className="max-w-6xl mx-auto relative z-10">
+      <div className="max-w-6xl xl:max-w-7xl mx-auto relative z-10 px-6">
         <div className="grid lg:grid-cols-3 gap-8 lg:gap-12">
           <div className="lg:col-span-2 order-1">
             <CheckoutForm

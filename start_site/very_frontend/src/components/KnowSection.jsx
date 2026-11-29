@@ -6,7 +6,7 @@ import Link from "next/link";
 export default function KnowSection() {
   return (
     <section className="py-24 bg-transparent order-b border-zinc-900">
-      <div className="max-w-6xl mx-auto px-6 text-center">
+      <div className="max-w-7xl mx-auto px-6 text-center">
         <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
           More to <span className="text-pink-400">Know</span>
         </h2>
@@ -17,7 +17,7 @@ export default function KnowSection() {
           {[
             {
               title: "VeryCodedly Today",
-              desc: "What's happening in tech right now, explained in way under 10 minutes.",
+              desc: "What's happening in tech right now, explained in wayyy under 10 minutes.",
               slug: "verycodedly-today",
             },
             {

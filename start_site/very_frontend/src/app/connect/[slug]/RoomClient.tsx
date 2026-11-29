@@ -198,7 +198,7 @@ export default function RoomClient({ slug }: Props) {
                         </p> */}
                 </div>
             </div>
-            <div className="max-w-5xl mx-auto px-6">
+            <div className="max-w-5xl xl:max-w-6xl mx-auto px-6">
 
                 <IdentityCard handle={room.handle} />
 

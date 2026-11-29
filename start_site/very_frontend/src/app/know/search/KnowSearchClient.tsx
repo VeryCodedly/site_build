@@ -104,7 +104,7 @@ export default function KnowSearchClient({ initialQuery }: Props) {
         </Link>
       </Motion.div> */}
 
-      <section className="relative max-w-[97%] mx-auto pt-6 px-6 sm:px-8 pb-20">
+      <section className="relative max-w-[94%] mx-auto pt-6 px-6 sm:px-8 pb-20">
         <div className="max-w-3xl">
           <div className="flex items-center gap-3 mb-16">
             <span className="w-1.5 h-5 bg-lime-400 rounded-sm" />
@@ -118,7 +118,7 @@ export default function KnowSearchClient({ initialQuery }: Props) {
             </Motion.span>
           </div>
 
-          <h1 className="hero max-w-md sm:max-w-xl md:max-w-2xl text-5xl sm:text-6xl md:text-7xl font-black leading-[1.1] sm:leading-[1]">
+          <h1 className="hero max-w-md sm:max-w-xl md:max-w-2xl text-5xl sm:text-6xl md:text-7xl xl:text-8xl font-black leading-[1.1] sm:leading-[1]">
             <span className="text-[1.11em]">w</span>hat would you like to
             <span className="text-lime-400">
               {" "}know?
@@ -129,7 +129,7 @@ export default function KnowSearchClient({ initialQuery }: Props) {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="mt-4 text-sm text-gray-400/85 max-w-lg sm:max-w-xl md:max-w-2xl leading-relaxed"
+            className="mt-4 text-sm xl:text-base text-gray-400/85 max-w-lg sm:max-w-xl md:max-w-2xl leading-relaxed"
           >
               Search across VeryCodedly&apos;s media library for videos, podcasts, interviews, everything.
           </Motion.p>

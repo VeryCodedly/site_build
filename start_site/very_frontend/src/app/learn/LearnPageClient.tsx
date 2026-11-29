@@ -146,7 +146,7 @@ export default function LearnPage({ courses }: Props) {
       </section>
 
       {/* COURSES SECTION */}
-      <section id="courses" className="bg-black min-h-screen mx-auto px-8 py-20 order-y order-zinc-900">
+      <section id="courses" className="bg-black min-h-[70vh] mx-auto px-8 py-20 order-y order-zinc-900">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             {/* <div className="inline-flex items-center gap-2 bg-lime-400/10 px-3 py-1.5 rounded-full border border-lime-400/20 mb-4">
@@ -166,7 +166,8 @@ export default function LearnPage({ courses }: Props) {
         </div>
       </section>
 
-      <section className="max-w-6xl mx-auto min-h-screen py-16 px-8 flex flex-col items-left justify-center group/bar">
+      <section className="w-full py-16 px-8 flex flex-col items-left justify-center group/bar">
+        <div className="max-w-7xl w-full mx-auto">
         <div className="mb-12">
           <div className="flex items-center gap-3 mb-4">
             <span className="w-1.5 h-8 bg-lime-400 rounded-xs group-hover/bar:bg-pink-400 group-active/bar:bg-pink-400" />
@@ -244,12 +245,13 @@ export default function LearnPage({ courses }: Props) {
             </Motion.div>
           ))}
         </div>
+        </div>
       </section>
 
-      <section id="featured" className="relative min-h-screen w-full mx-auto px-8 py-16 group/bar flex flex-row items-start">
-        <div className="max-w-6xl mx-auto w-full">
+      <section id="featured" className="relative min-h-[70vh] w-full mx-auto px-8 py-16 group/bar flex flex-row items-start">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
-            <p className="text-xs uppercase tracking-widest text-gray-500 ml-2 mb-2 flex items-center gap-3">
+            <p className="text-xs uppercase tracking-widest text-gray-500 ml-1 mb-2 flex items-center gap-3">
               <span className="w-1.5 h-4 bg-lime-400 rounded-xs group-hover/bar:bg-pink-400 group-active/bar:bg-pink-400"></span>
               <Motion.span
                 initial={{ opacity: 0, y: 20 }}
@@ -346,7 +348,7 @@ export default function LearnPage({ courses }: Props) {
       </section>
 
       <section className="py-12 w-full mx-auto px-8 group">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
             <div>
               <div className="flex items-center gap-3 mb-4">
@@ -398,7 +400,7 @@ export default function LearnPage({ courses }: Props) {
       </section>
 
       <section className="py-12 w-full mx-auto px-8 group">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <div className="flex items-center gap-3 mb-4">

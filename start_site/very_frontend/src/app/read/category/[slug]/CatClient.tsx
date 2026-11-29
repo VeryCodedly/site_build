@@ -30,7 +30,7 @@ export default function CatClient({ category,
                 transition={{ duration: 0.4 }}
                 className="min-h-screen max-w-[90%] sm:max-w-[94%] bg-black text-white pb-20 px-2 mx-auto"
             >
-                <div className="max-w-5xl mx-auto">
+                <div className="max-w-5xl xl:max-w-7xl mx-auto">
                     {/* Title */}
                     <h1
                         className="pt-8 text-4xl sm:text-5xl font-black tracking-tight bg-gradient-to-r from-white via-lime-200 to-white bg-clip-text text-transparent uppercase"

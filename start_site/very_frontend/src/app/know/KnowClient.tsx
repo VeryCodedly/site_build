@@ -49,7 +49,7 @@ export default function KnowClient({ initialData }: Props) {
         Press play.
       </p>
 
-      <main id="know" className="relative max-w-6xl mx-auto py-12 px-5 sm:px-6">
+      <main id="know" className="relative max-w-6xl xl:max-w-7xl mx-auto py-12 px-5 sm:px-6 xl:px-0">
         {/* Featured */}
         {featured.length > 0 && (
           <section className="my-14 px-2 flex flex-col md:flex-row md:items-start gap-6 md:gap-4 group/bar">

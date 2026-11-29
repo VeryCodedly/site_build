@@ -5,7 +5,7 @@ import Link from "next/link";
 export default function ReadSection() {
   return (
     <section className="py-24 bg-transparent order-b border-zinc-900">
-      <div className="max-w-6xl mx-auto px-6 text-center">
+      <div className="max-w-7xl mx-auto px-6 text-center">
         <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
           Featured in  <span className="text-pink-400">Read</span>
         </h2>

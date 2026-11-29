@@ -89,7 +89,7 @@ export default function CourseListClient({ courses }: CourseListClientProps) {
                   {isComplete && <FontAwesomeIcon icon={faCheckCircle} className="text-lime-400" />}
                 </h2>
 
-                <p className="text-xs text-gray-300 line-clamp-3 sm:line-clamp-4 my-1.5 leading-relaxed">
+                <p className="text-xs lg:text-sm text-gray-300 line-clamp-3 sm:line-clamp-4 my-1.5 leading-relaxed">
                   {course.description || "No description available yet."}
                 </p>
 

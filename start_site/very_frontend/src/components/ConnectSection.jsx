@@ -5,11 +5,11 @@ import Link from "next/link";
 export default function ConnectSection() {
   return (
     <section className="py-24 bg-transparent order-b border-zinc-900">
-      <div className="max-w-6xl mx-auto px-6 text-center">
+      <div className="max-w-7xl mx-auto px-6 text-center">
         <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
           Connect on  <span className="text-lime-400">VeryCodedly</span>
         </h2>
-        <p className="text-sm sm:text-base text-gray-400 mb-12 max-w-2xl mx-auto">
+        <p className="text-sm sm:text-base text-gray-400 mb-12 max-w-xl mx-auto">
           No login. No signups. Just a unique handle you'll use in the chat rooms.
         </p>
 

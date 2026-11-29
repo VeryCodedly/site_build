@@ -5,7 +5,7 @@ import Image from 'next/image';
 export default function Community() {
   return (
     <section className="w-full bg-black py-24 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-6xl mx-auto flex flex-col md:flex-row md:items-center md:justify-between gap-12">
+      <div className="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center md:justify-between gap-12">
         
         {/* Left Content */}
         <div className="flex-1 text-center md:text-left">

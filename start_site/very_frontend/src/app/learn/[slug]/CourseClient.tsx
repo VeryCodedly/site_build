@@ -124,7 +124,7 @@ export default function CourseClient({ course, slug }: CourseClientProps) {
       </motion.div>
 
       {/* Course Header */}
-      <div className="mx-auto mb-8 max-w-5xl">
+      <div className="mx-auto mb-8 max-w-5xl xl:max-w-6xl">
         <div className="relative w-full mb-6 overflow-hidden rounded-2xl">
           <Image
             src={course.image || '/learn-post-image.png'}
@@ -158,7 +158,7 @@ export default function CourseClient({ course, slug }: CourseClientProps) {
       </div>
 
       {lessons.length > 0 && (
-        <section className="py-5 group/bar flex flex-col md:flex-row md:items-start gap-6 md:gap-4 max-w-5xl mx-auto">
+        <section className="py-5 group/bar flex flex-col md:flex-row md:items-start gap-6 md:gap-4 max-w-5xl xl:max-w-6xl mx-auto">
           <div className="flex items-center gap-2">
             <span className="w-1.5 h-8 bg-lime-400 rounded-xs group-hover/bar:bg-pink-400 group-active/bar:bg-pink-400 transition-colors" />
             <motion.h2

@@ -5,7 +5,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 export default function LearnSection() {
   return (
     <section className="py-24 bg-transparent order-y border-zinc-900">
-      <div className="max-w-6xl mx-auto px-6 text-center">
+      <div className="max-w-7xl mx-auto px-6 text-center">
         <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
           Learn with <span className="text-lime-400">VeryCodedly</span>
         </h2>
@@ -28,7 +28,7 @@ export default function LearnSection() {
             },
             {
               title: "React Explained",
-              desc: "Hooks, state, components, and the magic behind modern web apps.",
+              desc: "Hooks, state, components, and some of the magic behind modern web apps.",
               tag: "Advanced",
             },
           ].map((lesson, i) => (

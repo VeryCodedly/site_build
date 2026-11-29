@@ -16,7 +16,7 @@ export default function EverythingToday({ entries }: Props) {
 
     return (
         <section className="relative pt-10 lg:pt-16 pb-4 lg:pb-8 my-24 px-2 sm:px-4">
-            <div className="max-w-9xl mx-auto">
+            <div className="w-fullmx-auto">
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5 mb-8">
                     <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tighter">
                         Here&apos;s Everything,<span className="text-lime-400"> Today.</span>

@@ -33,7 +33,7 @@ export default function SeriesClient({ title, description, media }: Props) {
                 </Link>
             </motion.div>
 
-            <section className="max-w-5xl mx-auto bg-black text-white pb-18">
+            <section className="max-w-5xl xl:max-w-6xl mx-auto bg-black text-white pb-18">
                 <div className="mt-9 mb-6">
                     <h1 className="text-4xl sm:text-5xl font-black tracking-tight bg-gradient-to-r from-white via-lime-200 to-white bg-clip-text text-transparent uppercase">
                         {title.replaceAll("-", " ")}

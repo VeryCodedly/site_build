@@ -185,12 +185,12 @@ export default function ProductPage({ product, relatedProducts }: ProductClientP
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
           onClick={() => setIsCartOpen(true)}   // you need a state to control the sidebar
-          className="fixed bottom-4 right-2 z-70 bg-lime-400 text-black text-2xl sm:text-2xl p-3 rounded-full shadow-md shadow-lime-400/20 hover:shadow-lg transition-all duration-200"
+          className="fixed bottom-4 right-2 z-70 bg-lime-400 text-black text-2xl xl:text-3xl p-3.5 xl:p-4 rounded-full shadow-md shadow-lime-400/20 hover:shadow-lg transition-all duration-200"
         >
           <div className="relative">
             <FontAwesomeIcon icon={faCartShopping} />
             {totalItems > 0 && (
-              <span className="absolute -top-2 -right-2 bg-pink-400 text-black text-xs font-bold w-5 h-5 rounded-full flex items-center justify-center border-2 border-black">
+              <span className="absolute -top-2 -right-2 bg-pink-400 text-black text-xs xl:text-sm font-bold w-5 h-5 rounded-full flex items-center justify-center border-2 border-black">
                 {totalItems}
               </span>
             )}
@@ -217,7 +217,7 @@ export default function ProductPage({ product, relatedProducts }: ProductClientP
           </Link>
         </motion.div> */}
         
-      <div className="max-w-xl md:max-w-5xl mx-auto px-4 sm:px-6 py-16 pb-22">
+      <div className="max-w-xl md:max-w-5xl xl:max-w-6xl mx-auto px-4 sm:px-6 py-16 xl:mt-10 pb-22">
         <div className="grid md:grid-cols-2 gap-12 py-4 pb-4">
           <ImageGallery
             currentImage={selectedImage}
@@ -234,7 +234,7 @@ export default function ProductPage({ product, relatedProducts }: ProductClientP
               <h1 className="text-3xl sm:text-4xl font-black bg-gradient-to-r from-white via-lime-200 to-white bg-clip-text text-transparent tracking-tight">
                 {product.fancy_name}
               </h1>
-              {product.tagline && <p className="text-gray-400 text-sm mt-5">{product.tagline}</p>}
+              {product.tagline && <p className="text-gray-400 text-sm xl:text-base mt-5">{product.tagline}</p>}
             </div>
 
             <div>
@@ -265,7 +265,7 @@ export default function ProductPage({ product, relatedProducts }: ProductClientP
                 active:shadow-[0_2px_0_0_#00ff00] active:translate-y-1.5 hover:translate-y-0.5 transition-all duration-200
                 disabled:opacity-50 disabled:cursor-not-allowed"
               >
-                Yep <FontAwesomeIcon icon={faCartShopping} className="text-sm" />
+                Yep <FontAwesomeIcon icon={faCartShopping} className="text-sm xl:text-base" />
               </button>
             </div>
           </div>

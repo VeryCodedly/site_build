@@ -78,6 +78,7 @@ export default function MerchSection() {
 
   return (
     <section className="relative w-full py-20 bg-black px-4 text-center overflow-hidden">
+      <div className="max-w-8xl mx-auto mb-12">
       {/* Floating accents */}
       {/* <div className="absolute inset-0 -z-10 pointer-events-none">
         <div className="w-2 h-2 bg-lime-400 rounded-full absolute top-10 left-20 animate-ping"></div>
@@ -96,7 +97,7 @@ export default function MerchSection() {
       </div>
 
       {/* Carousel */}
-      <div className="relative flex items-center gap-12 md:gap-6 flex-col md:flex-row min-h-screen">
+      <div className="relative flex items-center gap-12 md:gap-6 flex-col md:flex-row min-h-[70vh]">
         <div className="relative mx-auto order-1 md:order-2 w-full h-full md:w-[40%] md:h-[50%]">
           <AnimatePresence mode="wait">
             <Link href="/merch">
@@ -203,6 +204,7 @@ export default function MerchSection() {
             sizes="(max-width: 768px) 100vw, 55vw"
           />
         </div>
+      </div>
       </div>
     </section>
   );

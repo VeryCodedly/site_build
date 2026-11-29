@@ -35,7 +35,7 @@ export default function Footer() {
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.05),transparent_60%)] pointer-events-none"></div>
 
       {/* content grid */}
-      <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative max-w-5xl xl:max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 xl:px-2">
         <div className="grid grid-cols-2 sm:grid-cols-4 pt-8 gap-12">
           {/* Brand Column */}
           <div className="flex justify-center">

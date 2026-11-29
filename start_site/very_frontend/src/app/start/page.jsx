@@ -9,7 +9,7 @@ import { faArrowRight, faCode, faBookOpen, faCompass, faMicrochip, faMoneyBillTr
 export default function StartPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-black to-zinc-950/40 text-white px-6 pt-20 pb-28">
-      <div className="max-w-5xl mx-auto space-y-16">
+      <div className="max-w-5xl xl:max-w-6xl mx-auto space-y-16">
 
         {/* HERO */}
         <section className="space-y-6 text-left">
@@ -22,7 +22,7 @@ export default function StartPage() {
             Start <span className="bg-gradient-to-r from-white via-lime-200 to-white bg-clip-text text-transparent">Here</span>
           </h1>
 
-          <p className="text-base text-gray-300/80 max-w-5xl mx-auto md:mx-0 leading-relaxed">
+          <p className="text-base text-gray-300/80 max-w-5xl xl:max-w-6xl mx-auto md:mx-0 leading-relaxed">
             Hey. Welcome to <span className="font-semibold text-lime-400">VeryCodedly.</span>{" "}
             If this is your first time here, this page will guide you through the
             best places to begin from courses to articles, series to chatrooms, and a few
@@ -368,7 +368,7 @@ export default function StartPage() {
         <section className="relative pt-12">
           {/* <div className="absolute left-0 top-0 w-24 h-px bg-zinc-800" /> */}
 
-          <div className="space-y-4 max-w-4xl">
+          <div className="space-y-4 max-w-4xl xl:max-w-5xl">
             <h2 className="text-2xl font-bold text-white pb-2">Why We Do This</h2>
 
             <p className="text-gray-300/90 leading-relaxed">

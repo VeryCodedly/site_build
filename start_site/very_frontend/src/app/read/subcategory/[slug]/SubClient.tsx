@@ -52,8 +52,8 @@ export default function SubClient({
                 </Link>
             </motion.div>
             <section className="min-h-screen max-w-[90%] sm:max-w-[94%] mx-auto bg-black text-white px-2 pb-20">
-                <div className="max-w-5xl mx-auto">
-                    <div className="max-w-5xl mx-auto">
+                <div className="max-w-5xl xl:max-w-7xl mx-auto">
+                    {/* <div className="max-w-5xl mx-auto"> */}
                         <h1 className="pt-8 text-4xl sm:text-5xl font-black tracking-tight bg-gradient-to-r from-white via-lime-200 to-white bg-clip-text text-transparent uppercase">
                             {name}
                         </h1>
@@ -64,7 +64,7 @@ export default function SubClient({
                                 </p>
                             </div>
                         )}
-                    </div>
+                    {/* </div> */}
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
