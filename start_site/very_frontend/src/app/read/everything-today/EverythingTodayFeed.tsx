@@ -101,7 +101,7 @@ export default function EverythingTodayFeed({ initialData }: Props) {
                                 Today.{" "}
                             </Motion.span>
                         </h1>
-                        <p className="text-sm text-zinc-500 mt-4 leading-relaxed tracking-tight">
+                        <p className="text-sm text-gray-500/80 mt-4 leading-relaxed tracking-tight">
                             Tech news and updates, unsolicited thoughts, and everything else that didn&apos;t get a full post.
                         </p>
                     </div>

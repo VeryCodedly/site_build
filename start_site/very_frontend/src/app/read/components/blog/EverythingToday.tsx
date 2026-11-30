@@ -21,7 +21,7 @@ export default function EverythingToday({ entries }: Props) {
                     <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tighter">
                         Here&apos;s Everything,<span className="text-lime-400"> Today.</span>
                     </h2>
-                    <p className="text-sm text-gray-500 tracking-tight">
+                    <p className="text-sm text-gray-600 tracking-tight">
                         This is where everything in between goes. And then some.
                     </p>
                 </div>
