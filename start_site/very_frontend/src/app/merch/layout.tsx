@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "VeryCodedly Supply",
+  title: "VC Supply",
   description: "Apparel, accessories, desk gear, and everyday essentials from VeryCodedly. We make it, you make it look good.",
   alternates: {
     canonical: "https://verycodedly.com/merch",
   },
   openGraph: {
-    title: "VeryCodedly Supply",
+    title: "VC Supply",
     description: "Apparel, accessories, desk gear, and everyday essentials from VeryCodedly. We make it, you make it look good.",
     siteName: 'VeryCodedly',
     url: "https://verycodedly.com/merch",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "VeryCodedly Supply",
+    title: "VC Supply",
     description: "Apparel, accessories, desk gear, and everyday essentials from VeryCodedly. We make it, you make it look good.",
     images: ["https://verycodedly.com/merch/twitter-image.png"],
     creator: '@verycodedly'

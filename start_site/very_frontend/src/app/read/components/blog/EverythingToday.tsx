@@ -93,7 +93,7 @@ export default function EverythingToday({ entries }: Props) {
                 <div className="mt-6 flex items-center justify-end">
                     <Link
                         href="/read/everything-today"
-                        className="group flex items-center gap-1.5 text-lime-400 hover:text-lime-300 tracking-tighter text-sm font-medium transition-colors whitespace-nowrap"
+                        className="group flex items-center gap-1.5 text-lime-400 hover:text-lime-300 active:text-lime-300 tracking-tighter text-sm font-medium transition-colors whitespace-nowrap"
                     >
                         Read everything
                         <FontAwesomeIcon icon={faArrowRight} className="text-xs group-active:translate-x-0.5 transition-transform" />
