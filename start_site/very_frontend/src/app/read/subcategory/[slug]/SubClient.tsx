@@ -46,7 +46,7 @@ export default function SubClient({
     return (
         <section>
             <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.3 }}>
-                <Link href="/read" className="inline-flex items-center  text-lime-400 mt-10 ml-5 hover:text-white text-sm sm:text-base active:text-white active:scale-60 transition-all duration-300"
+                <Link href="/read" className="inline-flex items-center  text-lime-400 mt-10 ml-6 hover:text-white text-sm sm:text-base active:text-white active:scale-60 transition-all duration-300"
                     aria-label="Back to Read button">
                     <FontAwesomeIcon icon={faArrowLeft} size="lg" />
                 </Link>
