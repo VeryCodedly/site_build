@@ -63,7 +63,7 @@ export default function Header() {
           <Image
             src="/images/favicon-main.svg"
             alt="Logo"
-            className="h-12 w-20 object-cover hover:scale-105 active:scale-75 transition-all duration-400"
+            className="h-12 w-20 xl:h-16 xl:w-24 object-cover hover:scale-105 active:scale-75 transition-all duration-400"
             width={0}
             height={0}
             priority
@@ -72,7 +72,7 @@ export default function Header() {
         {/* </div> */}
       </Link>
       {/* </div> */}
-      <nav className="space-x-18 text-xs hidden md:flex">
+      <nav className="space-x-18 text-xs xl:text-sm hidden md:flex">
         <Link aria-label="VeryCodedly Read" href="/read" className="px-2 text-white hover:text-lime-400 active:text-lime-300 transition">READ</Link>
         <Link aria-label="VeryCodedly Learn" href="/learn" className="px-2 text-white hover:text-lime-400 active:text-lime-300 transition">LEARN</Link>
         <Link aria-label="VeryCodedly Know" href="/know" className="px-2 text-white hover:text-lime-400 active:text-lime-300 transition">KNOW</Link>
@@ -81,9 +81,9 @@ export default function Header() {
       </nav>
       <div className="mr-4 flex items-center">
         <Link href="/merch" aria-label="VeryCodedly Supply"
-              className="hidden md:inline-flex cursor-pointer border-2 border-gray-500/100 bg-lime-400 text-black px-3.5 py-1 rounded-full hover:bg-white active:bg-white hover:text-black
+              className="hidden md:inline-flex cursor-pointer border-2 xl:border-3 border-gray-500/100 bg-lime-400 text-black px-3.5 xl:px-4.5 py-1 xl:py-1.5 rounded-full hover:bg-white active:bg-white hover:text-black
                         active:text-black shadow-[0_3.5px_0_0_#39ff14] hover:shadow-[0_2px_0_0_#39ff14] active:shadow-[0_2px_0_0_#00ff00] active:translate-y-1.5 hover:translate-y-0.5 transition-all duration-200">
-          <FontAwesomeIcon className="" icon={faCartShopping} size="sm" />
+          <FontAwesomeIcon className="" icon={faCartShopping} size="" />
           <span className="sr-only">VeryCodedly Supply</span>
         </Link>
       </div>
