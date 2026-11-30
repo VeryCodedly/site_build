@@ -14,7 +14,7 @@ export default function Hero() {
         {/* <div className="w-full max-w-[400px] min-w-[180px] min-h-[180px] sm:min-h-[180px] md:min-h-[230px] flex relative"> */}
         <div className="w-full max-w-[340px] sm:max-w-[400px] xl:max-w-[500px] min-h-[180px] min-w-[300px] sm:min-h-[230px] xl:min-h-[270px] sm:min-w-[400px] flex relative">
           <h1 className="hero text-[2.9rem] sm:text-6xl md:text-6xl lg:text-6xl xl:text-7xl text-white font-extrabold leading-tight">
-            <span className="hero opacity-50 w-full max-w-[400px] xl:max-w-[500px] min-h-[180px] min-w-[300px] sm:min-h-[230px] xl:min-h-[270px] sm:min-w-[400px] flex absolute">
+            <span className="hero opacity-40 w-full max-w-[400px] xl:max-w-[500px] min-h-[180px] min-w-[300px] sm:min-h-[230px] xl:min-h-[270px] sm:min-w-[400px] flex absolute">
               Ready to see what's next in Tech?
             </span>
             <Typewriter
@@ -31,12 +31,12 @@ export default function Hero() {
           What you need to know, straight to the point from <span className='text-lime-400/90'>VeryCodedly.</span>
         </p>
         <div className="flex space-x-4">
-          <Link href="/learn" aria-label="Learn Page button" className="xl:text-lg font-bold sm:font-bold border-3 xl:border-4 border-gray-500/100 bg-lime-400 text-black px-6 xl:px-8 py-1.5 rounded-full hover:bg-white active:bg-white hover:text-black
+          <Link href="/learn" aria-label="Learn Page button" className="xl:text-lg font-bold sm:font-bold border-3 xl:border-4 border-gray-500/100 bg-lime-400 text-black px-6 xl:px-8 py-1 xl:py-1.5 rounded-full hover:bg-white active:bg-white hover:text-black
             active:text-black shadow-[0_4px_0_0_#39ff14] hover:shadow-[0_2px_0_0_#39ff14] active:shadow-[0_2px_0_0_#00ff00] active:translate-y-1.5 hover:translate-y-0.5 transition-all duration-200">
             <span className="lg:hidden">Learn</span>
             <span className="hidden lg:inline">Start Learning</span>
           </Link>
-          <Link href="/read" aria-label="Read Page button" className="xl:text-lg hover:font-semibold border-3 xl:border-4 border-gray-500/100 px-7 xl:px-8 py-1.5 rounded-full text-white hover:bg-white active:bg-white hover:text-black
+          <Link href="/read" aria-label="Read Page button" className="xl:text-lg hover:font-semibold border-3 xl:border-4 border-gray-500/100 px-7 xl:px-8 py-1 xl:py-1.5 rounded-full text-white hover:bg-white active:bg-white hover:text-black
             active:text-black shadow-[0_4px_0_0_#39ff14] hover:shadow-[0_2px_0_0_#39ff14] active:shadow-[0_2px_0_0_#00ff00] active:translate-y-1.5 hover:translate-y-0.5 transition-all duration-200">
             <span className="lg:hidden">Read</span>
             <span className="hidden lg:inline">Read Something</span>

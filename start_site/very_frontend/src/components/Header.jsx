@@ -81,9 +81,9 @@ export default function Header() {
       </nav>
       <div className="mr-4 flex items-center">
         <Link href="/merch" aria-label="VeryCodedly Supply"
-              className="hidden md:inline-flex cursor-pointer border-2 xl:border-3 border-gray-500/100 bg-lime-400 text-black px-3.5 xl:px-4.5 py-1 xl:py-1.5 rounded-full hover:bg-white active:bg-white hover:text-black
+              className="hidden md:inline-flex cursor-pointer border-2 xl:border-3 border-gray-500/100 bg-lime-400 text-black px-3.5 xl:px-4 py-1 xl:py-1.5 rounded-full hover:bg-white active:bg-white hover:text-black
                         active:text-black shadow-[0_3.5px_0_0_#39ff14] hover:shadow-[0_2px_0_0_#39ff14] active:shadow-[0_2px_0_0_#00ff00] active:translate-y-1.5 hover:translate-y-0.5 transition-all duration-200">
-          <FontAwesomeIcon className="" icon={faCartShopping} size="" />
+          <FontAwesomeIcon className="" icon={faCartShopping} size="sm" />
           <span className="sr-only">VeryCodedly Supply</span>
         </Link>
       </div>

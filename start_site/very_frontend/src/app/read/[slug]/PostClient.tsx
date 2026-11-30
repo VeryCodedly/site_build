@@ -50,7 +50,7 @@ export default function PostClient({ post, related, trending }: PostClientProps)
                 </Link>
             </motion.div>
 
-            <section className="max-w-4xl xl:max-w-6xl mx-auto pb-10">
+            <section className="max-w-4xl xl:max-w-5xl mx-auto pb-10">
                 <PostContent post={post} contentJson={contentJson} />
                 <RelatedPostsSection posts={related} trending={trending} name={post.subcategory?.name} />
             </section>

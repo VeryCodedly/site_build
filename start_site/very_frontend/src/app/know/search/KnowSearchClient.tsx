@@ -106,7 +106,7 @@ export default function KnowSearchClient({ initialQuery }: Props) {
 
       <section className="relative max-w-[94%] mx-auto pt-6 px-6 sm:px-8 pb-20">
         <div className="max-w-3xl">
-          <div className="flex items-center gap-3 mb-16">
+          <div className="flex items-center gap-3 mb-12">
             <span className="w-1.5 h-5 bg-lime-400 rounded-sm" />
             <Motion.span
               initial={{ opacity: 0, y: 20 }}
@@ -118,7 +118,7 @@ export default function KnowSearchClient({ initialQuery }: Props) {
             </Motion.span>
           </div>
 
-          <h1 className="hero max-w-md sm:max-w-xl md:max-w-2xl text-5xl sm:text-6xl md:text-7xl xl:text-8xl font-black leading-[1.1] sm:leading-[1]">
+          <h1 className="hero max-w-md sm:max-w-xl md:max-w-2xl text-5xl sm:text-6xl md:text-7xl xltext-8xl font-black leading-[1.1] sm:leading-[1]">
             <span className="text-[1.11em]">w</span>hat would you like to
             <span className="text-lime-400">
               {" "}know?
@@ -157,7 +157,7 @@ export default function KnowSearchClient({ initialQuery }: Props) {
           </div>
         </form>
 
-        <section className="mt-18 sm:mt-13">
+        <section className="mt-18 sm:mt-16">
           {!searched && (
             <div className="pt-10 pb-4 text-center text-gray-600">
               Search the library to find something worth knowing.

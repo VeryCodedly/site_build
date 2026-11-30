@@ -17,7 +17,7 @@ export default function QuantitySelector({ quantity, onQuantityChange, min = 1, 
   return (
     <div>
       <label className="block text-xs text-gray-500 mb-2">Quantity</label>
-      <div className="flex items-center gap-4 xl:gap-5">
+      <div className="flex items-center gap-4 xl:gap-8.5">
         <button
           aria-label="Decrease quantity"
           onClick={decrement}

@@ -33,7 +33,7 @@ export default function MediaClient({ media }: Props) {
           <span className="sr-only">Back to Know</span>
         </Link>
       </motion.div>
-      <section className="max-w-4xl xl:max-w-6xl mx-auto min-h-screen bg-black text-white pb-8">
+      <section className="max-w-4xl xl:max-w-5xl mx-auto min-h-screen bg-black text-white pb-8">
         <div className="relative w-full group overflow-hidden select-none">
           <Image
             src={media.thumbnail}

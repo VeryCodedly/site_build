@@ -81,9 +81,9 @@ export default function EverythingTodayFeed({ initialData }: Props) {
         <main className="mx-auto w-full max-w-5xl xl:max-w-6xl px-8 py-24 lg:px-4">
             <header className="mb-10">
                 <p className="text-[10px] tracking-[0.2em] uppercase mb-5">
-                    <Link href={"/"} className="text-gray-600">VeryCodedly</Link>
+                    <Link href={"/"} className="text-gray-600 hover:text-lime-400/40 active:text-lime-400/40">VeryCodedly</Link>
                     <span className="text-zinc-600 mx-1.5">/</span>
-                    <Link href={"/read"} className="text-gray-600">Read</Link>
+                    <Link href={"/read"} className="text-gray-600 hover:text-lime-400/60 active:text-lime-400/60">Read</Link>
                     <span className="text-zinc-600 mx-1.5">/</span>
                     <span className="text-lime-400/80">ET</span>
                 </p>
