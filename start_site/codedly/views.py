@@ -687,7 +687,7 @@ class EverythingView(generics.ListAPIView):
     def get_queryset(self):
         return (
             Everything.objects
-            .select_related("subcategory", "subcategory__category")
+            .select_related("subcategory") # , "subcategory__category"
             .filter(status="published")
             .order_by("-created_at", "-pk")
         )

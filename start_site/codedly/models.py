@@ -663,7 +663,7 @@ class Everything(models.Model):
     class Meta:
         ordering = ["-created_at"]
         indexes = [
-            models.Index(fields=["status", "-created_at"]),
+            models.Index(fields=["status", "-created_at", "-id"]),
             models.Index(fields=["subcategory", "status", "-created_at"]),
         ]
 
