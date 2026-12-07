@@ -30,7 +30,7 @@ export default function EverythingToday({ entries }: Props) {
                     <div className="hidden md:block absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-zinc-800 to-transparent" />
 
                     <div className="flex flex-col md:flex-row">
-                        {entries.slice(0, 3).map((entry, index) => (
+                        {entries.map((entry, index) => (
                             <motion.article
                                 key={entry.id}
                                 initial={{ opacity: 0, y: 10 }}

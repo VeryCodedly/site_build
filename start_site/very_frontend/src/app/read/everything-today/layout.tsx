@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 const pageTitle = "Everything, Today | VeryCodedly";
 
 const pageDescription =
-  "Interesting things, passing thoughts, and stories worth keeping. Beyond the headlines.";
+  "Tech news and updates, unsolicited thoughts, and everything else that didn't get a full post.";
 
 const pageUrl = "https://verycodedly.com/read/everything-today";
 
@@ -21,7 +21,6 @@ export const metadata: Metadata = {
     "coding",
     "software",
     "digital culture",
-    "interesting stories",
     "VeryCodedly",
   ],
 

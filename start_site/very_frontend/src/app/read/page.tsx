@@ -18,7 +18,7 @@ export default async function ReadPage() {
       next: { revalidate },
     }),
 
-    fetch(`${apiUrl}/everything/?page_size=3`, {
+    fetch(`${apiUrl}/everything/home/`, {
       next: { revalidate },
     }),
   ]);
@@ -27,7 +27,7 @@ export default async function ReadPage() {
 
   const techData = techRes.ok? await techRes.json() : {};
 
-  const everythingData = everythingRes.ok? await everythingRes.json() : { everything: [] };
+  const everythingData = everythingRes.ok ? await everythingRes.json() : [];
 
   return (
     <>

@@ -673,6 +673,19 @@ class LessonDetailView(generics.RetrieveAPIView):
         return Response(data)
     
 
+class EverythingHomeView(generics.ListAPIView):
+    serializer_class = EverythingSerializer
+    pagination_class = None
+
+    def get_queryset(self):
+        return (
+            Everything.objects
+            .filter(status="published")
+            .select_related("subcategory")
+            .order_by("-created_at", "-pk")[:3]
+        )
+        
+        
 class EverythingPagination(CursorPagination):
     page_size = 15
     page_size_query_param = "page_size"

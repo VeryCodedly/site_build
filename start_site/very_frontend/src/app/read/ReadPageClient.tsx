@@ -30,10 +30,7 @@ interface Props {
     bchCrypto: Post[];
   };
 
-  everythingData: {
-    results: EverythingData[];
-  };
-
+  everythingData: EverythingData[];
 }
 
 interface CodeData {
@@ -68,7 +65,7 @@ export default function ReadPageClient({ initialData, techData, everythingData }
     bchCrypto = [],
   } = techData || {};
 
-  const { results: everything = [] } = everythingData || {};
+  const everything = everythingData || {};
 
   const {
     ref: codeRef,
@@ -165,7 +162,7 @@ export default function ReadPageClient({ initialData, techData, everythingData }
         {/* scroll cue */}
         <a href="#posts">
           <Motion.div
-            className="absolute bottom-6 sm:bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 z-30 text-gray-400"
+            className="absolute bottom-6 sm:bottom-6 xl:bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 z-30 text-gray-400"
             animate={{ y: [0, 10, 0] }}
             style={{ minHeight: '3rem' }} // reserve vertical space
             transition={{ repeat: Infinity, duration: 2 }}
