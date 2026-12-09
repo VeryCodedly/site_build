@@ -200,7 +200,7 @@ export default function EverythingTodayFeed({ initialData }: Props) {
                     <button
                         onClick={loadMore}
                         disabled={loading}
-                        className="font-semibold cursor-pointer border-3 border-gray-500/100 bg-transparent text-white text-sm px-7 py-1 rounded-full hover:bg-white active:bg-white hover:text-black
+                        className="font-semibold cursor-pointer border-3 border-gray-500/100 bg-transparent text-white text-sm px-6 py-1 rounded-full hover:bg-white active:bg-white hover:text-black
                                 active:text-black shadow-[0_4px_0_0_#ff69b4] hover:shadow-[0_2px_0_0_#fe379a] active:shadow-[0_2px_0_0_#fe379a] active:translate-y-1.5 hover:translate-y-0.5 transition-all duration-200 disabled:opacity-50 disabled:pointer-events-none"
                     >
                         {loading ? "Loading..." : "Load more"}

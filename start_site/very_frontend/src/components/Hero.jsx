@@ -14,7 +14,7 @@ export default function Hero() {
         {/* <div className="w-full max-w-[400px] min-w-[180px] min-h-[180px] sm:min-h-[180px] md:min-h-[230px] flex relative"> */}
         <div className="w-full max-w-[340px] sm:max-w-[400px] xl:max-w-[500px] min-h-[180px] min-w-[300px] sm:min-h-[230px] xl:min-h-[270px] sm:min-w-[400px] flex relative">
           <h1 className="hero text-[2.9rem] sm:text-6xl md:text-6xl lg:text-6xl xl:text-7xl text-white font-extrabold leading-tight">
-            <span className="hero opacity-40 w-full max-w-[400px] xl:max-w-[500px] min-h-[180px] min-w-[300px] sm:min-h-[230px] xl:min-h-[270px] sm:min-w-[400px] flex absolute">
+            <span className="hero opacity-25 w-full max-w-[400px] xl:max-w-[500px] min-h-[180px] min-w-[300px] sm:min-h-[230px] xl:min-h-[270px] sm:min-w-[400px] flex absolute">
               Ready to see what's next in Tech?
             </span>
             <Typewriter
