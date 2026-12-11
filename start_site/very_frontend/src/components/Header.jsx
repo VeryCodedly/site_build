@@ -63,7 +63,7 @@ export default function Header() {
           <Image
             src="/images/favicon-main.svg"
             alt="Logo"
-            className="h-12 w-20 xl:h-16 xl:w-24 object-cover hover:scale-105 active:scale-75 transition-all duration-400 brightness-115 saturate-190 contrast-105 hover:brightness-130"
+            className="h-12 w-20 xl:h-16 xl:w-24 object-cover hover:scale-105 active:scale-75 transition-all duration-400 brightness-115 saturate-190 contrast-105 hover:brightness-130 active::brightness-130"
             width={100}
             height={100}
             priority

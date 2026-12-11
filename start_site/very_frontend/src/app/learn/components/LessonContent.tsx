@@ -55,7 +55,7 @@ const formatLessonText = (text?: string): React.ReactNode => {
     // Handle **bold**
     if (part.startsWith('**') && part.endsWith('**') && part.length > 4) {
       return (
-        <strong key={index} className="font-semibold text-white group-hover:text-lime-400">
+        <strong key={index} className="font-semibold text-white group-hover:text-lime-400 group-active:text-lime-400">
           {part.slice(2, -2)}
         </strong>
       );
@@ -75,7 +75,7 @@ const formatLessonText = (text?: string): React.ReactNode => {
       return (
         <code
           key={index}
-          className="break-words not-italic px-2 py-0.5 mx-0 rounded-md bg-zinc-900/90 border border-white/10 group-hover:text-lime-400 text-gray-100 font-mono text-[0.95em]"
+          className="break-words not-italic px-2 py-0.5 mx-0 rounded-md bg-zinc-900/90 border border-white/10 group-hover:text-lime-400 group-active:text-lime-400 text-gray-100 font-mono text-[0.95em]"
         >
           {part.slice(1, -1)}
         </code>
@@ -126,7 +126,7 @@ export default function LessonContent({ content }: { content: Record<string, unk
       {json.title && (
   <header className="mb-12 text-center mx-auto max-w-4xl">    
     <h1 className="text-3xl sm:text-4xl font-bold text-white mb-2 leading-tight">
-      <span className="text-white bg-zinc-800/40 px-3 py-1 rounded-full inline-block mr-4 text-xl align-middle border border-zinc-800/80">
+      <span className="text-white bg-zinc-800/50 px-3 py-1 rounded-full inline-block mr-4 text-xl align-middle border border-zinc-800/80">
         {json.id}
       </span>
       <span className="align-middle">{json.title}</span>
