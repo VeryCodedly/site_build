@@ -173,7 +173,7 @@ export default function CourseClient({ course, slug }: CourseClientProps) {
           </div>
 
           {/* Grid of lessons */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 flex-1">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 px-1.5 sm:px-0 gap-3 flex-1">
             {lessons.map((lesson, index) => (
               <LessonCard
                 key={lesson.slug}

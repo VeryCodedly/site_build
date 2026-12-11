@@ -153,7 +153,7 @@ export default function Footer() {
           <Image
             src="/images/favicon-main.svg"
             alt="VeryCodedly Logo"
-            className="h-[100px] w-[100px] object-contain hover:scale-105 active:scale-75 transition-transform duration-300"
+            className="h-[100px] w-[100px] object-contain hover:scale-105 active:scale-75 transition-transform duration-300 brightness-115 saturate-190 contrast-105 hover:brightness-130"
             width={100}
             height={100}
             priority={true}

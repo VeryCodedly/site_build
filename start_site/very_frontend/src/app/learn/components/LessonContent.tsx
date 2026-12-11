@@ -40,11 +40,53 @@ interface LessonContentJSON {
   blocks: LessonBlock[];
 }
 
-export default function LessonContent({
-  content,
-}: {
-  content: Record<string, unknown>;
-}) {
+const formatLessonText = (text?: string): React.ReactNode => {
+  if (!text) return '';
+
+  // Normalize **`code`** or `**code**` into clean `code`
+  const normalized = text
+    .replace(/\*\*`([^`]+)`\*\*/g, '`$1`')
+    .replace(/`\*\*([^*]+)\*\*`/g, '`$1`');
+
+  // Split text by **bold**, *italic*, or `code`
+  const parts = normalized.split(/(\*\*.*?\*\*|\*[^\s*][^*]*?\*|`[^`]+`)/g);
+
+  return parts.map((part, index) => {
+    // Handle **bold**
+    if (part.startsWith('**') && part.endsWith('**') && part.length > 4) {
+      return (
+        <strong key={index} className="font-semibold text-white group-hover:text-lime-400">
+          {part.slice(2, -2)}
+        </strong>
+      );
+    }
+
+    // Handle *italic*
+    if (part.startsWith('*') && part.endsWith('*') && !part.startsWith('**') && part.length > 2) {
+      return (
+        <em key={index} className="italic text-gray-200">
+          {part.slice(1, -1)}
+        </em>
+      );
+    }
+
+    // Handle `inline code` with background 
+    if (part.startsWith('`') && part.endsWith('`') && part.length > 2) {
+      return (
+        <code
+          key={index}
+          className="break-words not-italic px-2 py-0.5 mx-0 rounded-md bg-zinc-900/90 border border-white/10 group-hover:text-lime-400 text-gray-100 font-mono text-[0.95em]"
+        >
+          {part.slice(1, -1)}
+        </code>
+      );
+    }
+
+    return part;
+  });
+};
+
+export default function LessonContent({ content }: { content: Record<string, unknown> }) {
   if (!content || typeof content !== "object") {
     console.warn("LessonContent: Invalid content format →", content);
     return (
@@ -84,7 +126,7 @@ export default function LessonContent({
       {json.title && (
   <header className="mb-12 text-center mx-auto max-w-4xl">    
     <h1 className="text-3xl sm:text-4xl font-bold text-white mb-2 leading-tight">
-      <span className="text-white bg-white/8 px-3 py-1 rounded-full inline-block mr-4 text-xl align-middle border border-white/20">
+      <span className="text-white bg-zinc-800/40 px-3 py-1 rounded-full inline-block mr-4 text-xl align-middle border border-zinc-800/80">
         {json.id}
       </span>
       <span className="align-middle">{json.title}</span>
@@ -126,7 +168,7 @@ export default function LessonContent({
             case "paragraph":
               return (
                 <p key={index} className="text-sm sm:text-base text-gray-300 leading-relaxed">
-                  {block.content}
+                  {formatLessonText(block.content)}
                 </p>
               );
 
@@ -141,9 +183,9 @@ export default function LessonContent({
                   {block.items?.map((item, i) => (
                     <li
                       key={i}
-                      className="hover:text-lime-400 active:text-lime-400 transition-colors duration-200 leading-relaxed"
+                      className="group hover:text-lime-400 active:text-lime-400 transition-colors duration-200 leading-relaxed"
                     >
-                      {item}
+                      {formatLessonText(item)}
                     </li>
                   ))}
                 </ul>
@@ -179,7 +221,7 @@ export default function LessonContent({
                                 key={ci}
                                 className="px-4 py-3 text-white/80 text-xs sm:text-base border-b border-white/10"
                               >
-                                {cell}
+                                {formatLessonText(cell)}
                               </td>
                             ))}
                           </tr>
@@ -211,7 +253,7 @@ export default function LessonContent({
                   key={index}
                   className="p-3 sm:p-4 border border-pink-500/20 bg-zinc-900/50 rounded-xl text-gray-300/90 italic backdrop-blur-sm shadow-lg text-sm"
                 >
-                  💡 {block.content}
+                  💡 {formatLessonText(block.content)}
                 </div>
               );
 

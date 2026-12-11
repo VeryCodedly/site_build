@@ -39,6 +39,16 @@ interface PostContentProps {
   contentJson: BlogContentJSON | null;
 }
 
+const formatPostText = (text?: string): string => {
+  if (!text) return '';
+  return text
+    .replace(/\*\*`([^`]+)`\*\*/g, '$1')                 // 1. Strips **`code`** -> code
+    .replace(/`\*\*([^*]+)\*\*`/g, '$1')                 // 2. Strips `**code**` -> code
+    .replace(/\*\*(.*?)\*\*/g, '$1')                     // 3. Strips **bold** -> bold
+    .replace(/(?<!\*)\*([^\s*][^*]*?)\*(?!\*)/g, '$1')   // 4. Strips *italic* -> italic (ignore math like 5 * 5)
+    .replace(/`([^`]+)`/g, '$1');                        // 5. Strips `code` -> code
+};
+
 export default function PostContent({ post, contentJson }: PostContentProps) {
 
   return (
@@ -167,11 +177,11 @@ export default function PostContent({ post, contentJson }: PostContentProps) {
                   );
                 }
                 case 'paragraph':
-                  return <p key={index} className="text-sm sm:text-base text-gray-300 leading-relaxed">{block.content || 'No content available.'}</p>;
+                  return <p key={index} className="text-sm sm:text-base text-gray-300 leading-relaxed">{formatPostText(block.content) || 'No content available.'}</p>;
                 case 'list':
                   return (
                     <ul key={index} className={`${block.style === 'number' ? 'list-decimal' : 'list-disc'} list-outside ml-4 sm:ml-6 space-y-3 text-sm sm:text-base text-gray-300`}>
-                      {block.items?.length ? block.items.map((item, i) => <li key={i} className="hover:text-lime-400 active:text-lime-400 transition-colors">{item}</li>) : <li>No items.</li>}
+                      {block.items?.length ? block.items.map((item, i) => <li key={i} className="hover:text-lime-400 active:text-lime-400 transition-colors">{formatPostText(item)}</li>) : <li>No items.</li>}
                     </ul>
                   );
                 case 'link':
@@ -209,7 +219,7 @@ export default function PostContent({ post, contentJson }: PostContentProps) {
                                   key={ci}
                                   className="px-4 py-3 text-white/80 text-xs sm:text-base border-b border-white/10"
                                 >
-                                  {cell}
+                                  {formatPostText(cell)}
                                 </td>
                               ))}
                             </tr>
@@ -221,7 +231,7 @@ export default function PostContent({ post, contentJson }: PostContentProps) {
                 case 'callout':
                   return (
                     <div key={index} className="p-3 sm:p-4 border border-pink-500/20 bg-zinc-900/50 rounded-xl text-gray-300/90 italic backdrop-blur-sm shadow-lg text-sm">
-                      💡 {block.content || 'No callout content.'}
+                      💡 {formatPostText(block.content) || 'No callout content.'}
                     </div>
                   );
                 case 'code':
