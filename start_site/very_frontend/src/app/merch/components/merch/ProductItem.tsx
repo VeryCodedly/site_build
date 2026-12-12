@@ -47,7 +47,7 @@ export default function ProductItem({ product, index }: ProductItemProps) {
             alt={product.fancy_name}
             fill
             sizes="(max-width: 768px) 50vw, (max-width: 1200px) 25vw, 20vw"
-            className="object-cover transition-transform duration-500 group-hover:scale-105"
+            className="object-cover transition-transform duration-500 group-hover:scale-105 brightness-110 saturate-110 contrast-100"
           />
 
           {product.is_sold_out && (

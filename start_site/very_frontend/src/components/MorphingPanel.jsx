@@ -93,8 +93,8 @@ export default function MorphingPanel({ className = "" }) {
   };
 
   return (
-    <div className="relative flex items-center justify-center w-[205px] h-[205px] xl:h-[240px] xl:w-[240px] [--cube-depth:101px] xl:[--cube-depth:118px] [--logo-radius:55px] xl:[--logo-radius:68px]
-       perspective-[900px] mx-auto" aria-label="Logo cube">
+    <div className="relative flex items-center justify-center w-[205px] h-[205px] xl:h-[240px] xl:w-[240px] [--cube-depth:101px] xl:[--cube-depth:118px] [--logo-radius:55px] xl:[--logo-radius:68px] [--logo-size:34px] xl:[--logo-size:40px]
+       perspective-[900px] mx-auto" aria-label="VeryCodedly Logo cube">
 
       <div className="absolute border-10 top-1/2 left-1/2 w-28 h-28 rounded-full bg-cyan-400/60 blur-3xl -translate-x-1/2 -translate-y-1/2 z-[-1] animate-pulse shadow-[0_0_10px_#00ffe0]" />
 
@@ -103,7 +103,7 @@ export default function MorphingPanel({ className = "" }) {
       animate-float hover:opacity-100 drop-shadow-[0_0_10px_#9AE600] rounded-full active:scale-90 active:opacity-100 active:drop-shadow-[0_0_5px_#9AE600]">
         <button className="cursor-pointer select-none -webkit-tap-highlight-color-transparent touch-none"
           onClick={() => setShowModal(true)}
-          aria-label="Logo cube button"
+          aria-label="Logo modal button"
           style={{
             transform: "translateZ(0px)",
             // top: "50%",
@@ -167,6 +167,8 @@ export default function MorphingPanel({ className = "" }) {
                     left: getLogoPosition(xDirection),
                     top: getLogoPosition(yDirection),
                     transform: "translate(-50%, -50%)",
+                    width: "var(--logo-size)",
+                    height: "var(--logo-size)",
                     userSelect: 'none',
                     WebkitUserSelect: 'none',
                     WebkitTouchCallout: 'none',

@@ -194,7 +194,7 @@ export default function LearnPage({ courses }: Props) {
               icon: faCode,
               color: "lime",
               href: "/learn/html-beginner-tutorial",
-              steps: ["HTML", "CSS", "JavaScript", "React"]
+              steps: ["HTML", "CSS", "JS", "React", "Git"]
             },
             {
               name: "Backend Mastery",
@@ -202,7 +202,7 @@ export default function LearnPage({ courses }: Props) {
               icon: faServer,
               color: "lime",
               href: "/learn/python-programming-foundations",
-              steps: ["Python", "APIs", "Django"]
+              steps: ["Python", "APIs", "Django", "Git"]
             },
             {
               name: "AI & Data Science",
@@ -210,7 +210,7 @@ export default function LearnPage({ courses }: Props) {
               icon: faBrain,
               color: "lime",
               href: "/learn/python-programming-foundations",
-              steps: ["Python", "Pandas", "ML Basics"]
+              steps: ["Python", "Pandas", "ML Basics", "Git"]
             },
           ].map((track, index) => (
             <Motion.div

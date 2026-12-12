@@ -160,7 +160,7 @@ export default function LessonContent({ content }: { content: Record<string, unk
                   id={`heading-${index}`} // for sidebar scroll
                   className="scroll-mt-24 text-lg sm:text-2xl text-white border-l-4 border-lime-400 pl-3 rounded-sm leading-tight"
                 >
-                  {block.content}
+                  {formatLessonText(block.content)}
                 </HeadingTag>
               );
             }

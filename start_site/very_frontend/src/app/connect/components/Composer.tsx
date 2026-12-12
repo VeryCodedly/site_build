@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef  } from "react";
+import { useState, useRef, useEffect  } from "react";
 import { Message } from "@/types/connect";
 
 
@@ -26,6 +26,21 @@ export default function Composer({ slug, onMessage, typing = [] }: Props) {
     const remaining = MAX_LENGTH - content.length;
     // const typingTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
     const lastTyping = useRef(0);
+    const ref = useRef<HTMLTextAreaElement>(null);
+
+    function autoGrow() {
+        const el = ref.current;
+        if (!el) return;
+
+        el.style.height = "auto";
+        const max = 109; // max height in px
+        el.style.height = `${Math.min(el.scrollHeight, max)}px`;
+    }
+
+    // Run after content in DOM, including on reset to ""
+    useEffect(() => {
+        autoGrow();
+    }, [content]);
 
 
     async function sendTyping() {
@@ -107,6 +122,7 @@ export default function Composer({ slug, onMessage, typing = [] }: Props) {
             </p>
             <textarea
                 rows={1}
+                ref={ref}
                 value={content}
                 maxLength={MAX_LENGTH}
                 onChange={(e) => {
@@ -125,8 +141,8 @@ export default function Composer({ slug, onMessage, typing = [] }: Props) {
                     }
                 }}
                 placeholder="Let's have it..."
-                className="w-full text-sm rounded-3xl bg-white/6 px-6 py-5 overflow-hidden border-b border-b-white/12 focus:border-b
-                            resize-none outline-none focus:border-b-lime-400/70 transition leading-5 text-gray-200 placeholder:text-gray-600"
+                className="w-full text-sm rounded-3xl bg-white/6 px-6 py-5 border-b border-b-white/12 focus:border-b [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden
+                           overflow-y-auto resize-none outline-none focus:border-b-lime-400/70 transition leading-5 text-gray-200 placeholder:text-gray-600"
             />
             <div className="flex items-center justify-between mt-3 pb-5 sm:pb-5 px-6.5 sm:px-6">
                 {/* <p className="text-xs text-gray-600"> */}

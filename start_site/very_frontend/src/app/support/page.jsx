@@ -207,7 +207,7 @@ export default function SupportPage() {
                 src="/images/SHELLy-smile.png"
                 alt="SHELLy says Hi"
                 fill
-                className="object-contain scale-110 sm:scale-150 mx-auto rounded-2xl"
+                className="object-contain scale-110 sm:scale-150 mx-auto rounded-2xl brightness-110 saturate-150 contrast-100"
                 sizes="..."
                 loading="eager"
               />

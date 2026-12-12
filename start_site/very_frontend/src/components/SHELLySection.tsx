@@ -35,7 +35,7 @@ export default function HomeMascot() {
             src="/images/SHELLy.svg"
             alt="SHELLy – VeryCodedly mascot"
             fill
-            className="object-contain object-center scale-x-[-1]"
+            className="object-contain object-center scale-x-[-1] brightness-110 saturate-150 contrast-100"
             priority
             sizes="(max-width: 768px) 100vw, 50vw"
           />

@@ -90,7 +90,7 @@ export default function StorePage({ products, error }: StoreClientProps) {
                     sizes="(max-width: 768px) 100vw, 50vw"
                     loading="eager"
                     quality={80}
-                    className="object-contain transition-transform duration-500 group-hover:scale-105" />
+                    className="object-contain transition-transform duration-500 group-hover:scale-105 brightness-100 saturate-110 contrast-100" />
                   {product.is_sold_out && (
                     <div className="absolute top-2 right-2 bg-black/80 backdrop-blur-sm px-2 py-0.5 rounded-full">
                       <span className="text-xs text-white font-medium">Sold Out</span>

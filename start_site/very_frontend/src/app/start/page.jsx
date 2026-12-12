@@ -94,6 +94,12 @@ export default function StartPage() {
               href="/learn/python-programming-foundations"
               icon={faCode}
             />
+            <Course
+              title="Git"
+              description="Version control for managing changes to your codebase."
+              href="/learn/git-github-foundations"
+              icon={faCode}
+            />
           </div>
         </section>
 
@@ -113,17 +119,17 @@ export default function StartPage() {
           <div className="grid md:grid-cols-3 gap-5">
             <Path
               title="Frontend Path"
-              steps={["HTML", "CSS", "JS", "React"]}
+              steps={["HTML", "CSS", "JS", "React", "Git"]}
               start="/learn/#courses"
             />
             <Path
               title="Backend Path"
-              steps={["Python", "APIs", "System Design"]}
+              steps={["Python", "APIs", "System Design", "Git"]}
               start="/learn/#courses"
             />
             <Path
               title="Full Stack Path"
-              steps={["HTML", "CSS", "JS", "React", "Python"]}
+              steps={["HTML", "CSS", "JS", "React", "Python", "Git"]}
               start="/learn/#courses"
             />
           </div>

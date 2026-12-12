@@ -30,7 +30,14 @@ interface CourseListClientProps {
 export default function CourseListClient({ courses }: CourseListClientProps) {
   const [progressMap, setProgressMap] = useState<Record<string, number>>({});
   const [confettiCourse, setConfettiCourse] = useState<string | null>(null);
+  const [visibleCourses, setVisibleCourses] = useState(3);   // added
   const hasMounted = useRef(false);
+
+  const loadMore = () => {
+    setVisibleCourses((prev) => Math.min(prev + 3, courses.length));
+  };
+  
+  const shownCourses = courses.slice(0, visibleCourses);
 
   useEffect(() => {
     if (typeof window === "undefined") return;
@@ -69,7 +76,7 @@ export default function CourseListClient({ courses }: CourseListClientProps) {
     <section>
       <ConfettiCelebration trigger={!!confettiCourse} onDone={() => setConfettiCourse(null)} />
 
-      {courses.map((course) => {
+      {shownCourses.map((course) => {
         const progress = progressMap[course.slug] ?? 0;
         const isComplete = progress === 100;
 
@@ -139,6 +146,18 @@ export default function CourseListClient({ courses }: CourseListClientProps) {
           </div>
         );
       })}
+
+      {courses && visibleCourses < courses.length && (
+        <div className="flex justify-center mt-12">
+          <button
+            onClick={loadMore}
+            className="hover:font-bold border-3 border-gray-500/100 px-7 py-1 rounded-full text-white hover:bg-white active:bg-white hover:text-black
+                        active:text-black shadow-[0_4px_0_0_#78ff02] hover:shadow-[0_2px_0_0_#00ff00] active:shadow-[0_2px_0_0_#00ff00] active:translate-y-1.5 hover:translate-y-0.5 transition-all duration-200"
+          >
+            <span className="hidden md:inline">Show </span>More
+          </button>
+        </div>
+      )}
     </section>
   );
 }

@@ -5,19 +5,19 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
-import { faTwitter, faYoutube, faFacebook, faDiscord, faLinkedin, faTiktok, faInstagram, faMedium, faDev } from "@fortawesome/free-brands-svg-icons";
+import { faTwitter, faYoutube, faFacebook, faDiscord, faLinkedin, faTiktok, faInstagram, faMedium, faDev, faThreads } from "@fortawesome/free-brands-svg-icons";
 
 
 const socials = [
   { icon: faYoutube, link: "https://www.youtube.com/@verycodedly", name: "Youtube" },
-  { icon: faDiscord, link: "https://discord.gg/53wVsqEcbE", name: "Discord" },
-  { icon: faTwitter, link: "https://x.com/verycodedly", name: "Twitter" },
+  { icon: faInstagram, link: "https://instagram.com/verycodedly", name: "Instagram" },
+  { icon: faTiktok, link: "https://tiktok.com/@verycodedly", name: "TikTok" },
   { icon: faEnvelope, link: "https://verycodedly.substack.com", name: "Substack" },
   { icon: faDev, link: "https://dev.to/verycodedly", name: "Dev.to" },
   { icon: faLinkedin, link: "https://linkedin.com/in/verycodedly", name: "LinkedIn" },
-  { icon: faInstagram, link: "https://instagram.com/verycodedly", name: "Instagram" },
-  { icon: faTiktok, link: "https://tiktok.com/@verycodedly", name: "TikTok" },
-  { icon: faFacebook, link: "https://facebook.com/verycodedly", name: "Facebook" },
+  { icon: faTwitter, link: "https://x.com/verycodedly", name: "Twitter" },
+  { icon: faDiscord, link: "https://discord.gg/53wVsqEcbE", name: "Discord" },
+  { icon: faThreads, link: "https://threads.com/@verycodedly", name: "Threads" },
 ];
 
 export default function Footer() {

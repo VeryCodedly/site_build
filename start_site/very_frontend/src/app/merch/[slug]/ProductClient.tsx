@@ -185,12 +185,12 @@ export default function ProductPage({ product, relatedProducts }: ProductClientP
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
           onClick={() => setIsCartOpen(true)}   // you need a state to control the sidebar
-          className="fixed bottom-4 right-2 z-70 bg-lime-400 text-black text-2xl xl:text-3xl p-3.5 xl:p-4 rounded-full shadow-md shadow-lime-400/20 hover:shadow-lg transition-all duration-200"
+          className="fixed bottom-4 right-2 z-70 bg-lime-400 text-black text-2xl xl:text-3xl p-4 xl:p-4.5 rounded-full shadow-md shadow-lime-400/20 hover:shadow-lg transition-all duration-200"
         >
           <div className="relative">
             <FontAwesomeIcon icon={faCartShopping} />
             {totalItems > 0 && (
-              <span className="absolute -top-2 -right-2 bg-pink-400 text-black text-xs xl:text-sm font-bold w-5 h-5 rounded-full flex items-center justify-center border-2 border-black">
+              <span className="absolute -top-2 -right-3 bg-pink-400 text-black text-xs xl:text-sm font-bold w-5 h-5 p-2.5 rounded-full flex items-center justify-center border-2 border-black">
                 {totalItems}
               </span>
             )}
@@ -282,7 +282,7 @@ export default function ProductPage({ product, relatedProducts }: ProductClientP
             <div className="relative">
               <motion.button
                 onClick={() => setOpenFit(!openFit)}
-                className="w-full relative overflow-hidden rounded-xl border-b border-gray-600/60 transition-all duration-300 hover:border-gray-500/50 group/btn"
+                className="w-full relative overflow-hidden rounded-xl border-b border-zinc-800/80 bg-gradient-to-b from-white/4 to-white/2 transition-all duration-300 hover:border-gray-500/50 group/btn"
                 whileTap={{ scale: 0.99 }}
               >        
                 <div className="relative flex items-center justify-between py-3 px-4 md:px-8">
@@ -307,7 +307,7 @@ export default function ProductPage({ product, relatedProducts }: ProductClientP
                     transition={{ duration: 0.3, ease: [0.34, 1.2, 0.64, 1] }}
                     className="overflow-hidden"
                   >
-                    <div className="mt-2 bg-white/4 rounded-2xl px-6 md:px-9 py-4">
+                    <div className="mt-2 bg-white/5 rounded-2xl px-6 md:px-9 py-4">
                       {/* check the size chart in the product images, */}
                       <p className="text-gray-300/90 text-sm leading-relaxed mb-3">
                         Most apparel fits true to size. We recommend ordering your usual size unless the product says otherwise.
@@ -327,7 +327,7 @@ export default function ProductPage({ product, relatedProducts }: ProductClientP
             <div className="relative">
               <motion.button
                 onClick={() => setOpenQuality(!openQuality)}
-                className="w-full relative overflow-hidden rounded-xl border-b border-gray-600/60 g-white/3 transition-all duration-300 hover:border-gray-500/50 group/btn"
+                className="w-full relative overflow-hidden rounded-xl border-b border-zinc-800/80 bg-gradient-to-b from-white/4 to-white/2 transition-all duration-300 hover:border-gray-500/50 group/btn"
                 whileTap={{ scale: 0.99 }}
               >        
                 <div className="relative flex items-center justify-between py-3 px-4 md:px-8">
@@ -352,7 +352,7 @@ export default function ProductPage({ product, relatedProducts }: ProductClientP
                     transition={{ duration: 0.4, ease: [0.34, 1.2, 0.64, 1] }}
                     className="overflow-hidden"
                   >
-                    <div className="mt-2 bg-white/4 rounded-2xl px-6 md:px-9 py-4">      
+                    <div className="mt-2 bg-white/5 rounded-2xl px-6 md:px-9 py-4">      
                       <p className="text-gray-300/90 text-sm leading-relaxed mb-3">
                         Quality matters. If your order arrives with a manufacturing defect, let us know within 7 days and include a few clear photos.
                       </p>

@@ -80,7 +80,7 @@ export default function ProductCard({ product, index, onAddToCart }: ProductCard
             src={currentImage}
             alt={product.fancy_name}
             fill
-            className="object-cover transition-transform duration-500 group-hover:scale-105"
+            className="object-cover transition-transform duration-500 group-hover:scale-105 saturate-110 contrast-100"
             sizes="(max-width: 768px) 50vw, (max-width: 1200px) 25vw, 20vw"
           />
           
