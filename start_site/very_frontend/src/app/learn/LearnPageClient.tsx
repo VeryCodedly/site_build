@@ -80,6 +80,11 @@ export default function LearnPage({ courses }: Props) {
           <div className="flex flex-col sm:flex-row items-center gap-8 py-12">
             <a
               href="#courses"
+              onClick={(e) => {
+                e.preventDefault();
+                document.getElementById("courses")?.scrollIntoView({ behavior: "smooth" });
+              }}
+              aria-label="Scroll to courses"
               className="font-bold sm:font-bold cursor-pointer border-3 border-gray-500/100 bg-lime-400 text-black px-6 py-1 rounded-full hover:bg-white active:bg-white hover:text-black
             active:text-black shadow-[0_4px_0_0_#39ff14] hover:shadow-[0_2px_0_0_#39ff14] active:shadow-[0_2px_0_0_#00ff00] active:translate-y-1.5 hover:translate-y-0.5 transition-all duration-200"
             >
@@ -283,10 +288,28 @@ export default function LearnPage({ courses }: Props) {
                 name: "What is JavaScript?",
                 slug: "what-is-javascript",
                 course: "javascript-programming-foundations",
-                desc: "JavaScript is the programming language that brings web pages to life. While HTML handles structure and CSS handles style, JavaScript controls interactivity. It lets websites respond to clicks, inputs, and real-time data.",
+                desc: "JavaScript is the programming language that brings web pages to life. While HTML handles structure and CSS handles style, JavaScript controls interactivity.",
                 image: "logos/javascript.svg",
                 level: "Beginner",
                 duration: "10+ min"
+              },
+              {
+                name: "React 101",
+                slug: "introduction-to-react",
+                course: "react-beginner-tutorial",
+                desc: "React is a JavaScript library for building user interfaces. It helps developers build fast and interactive web apps using reusable pieces called components.",
+                image: "logos/react.svg",
+                level: "Beginner",
+                duration: "10 min"
+              },
+              {
+                name: "Git? What's That?",
+                slug: "what-is-git-how-to-set-it-up",
+                course: "git-github-foundations",
+                desc: "Git is a version control system that tracks changes in your files over time. Think of it like a save-point system for your code.",
+                image: "logos/git.svg",
+                level: "Beginner",
+                duration: "12 min"
               }
             ].map((topic, idx) => (
               <Motion.div
@@ -340,8 +363,15 @@ export default function LearnPage({ courses }: Props) {
           </div>
 
           <div className="mt-10 text-center">
-            <a href="#courses" className="text-sm inline-flex items-center gap-2 text-gray-400 hover:text-white active:text-white transition-colors">
-              Browse courses <FontAwesomeIcon icon={faArrowRight} size="sm" />
+            <a href="#courses"
+              onClick={(e) => {
+                e.preventDefault();
+                document.getElementById("courses")?.scrollIntoView({ behavior: "smooth" });
+              }}
+              aria-label="Scroll to courses"
+              className="text-sm inline-flex items-center gap-2 text-gray-400 hover:text-white active:text-white transition-colors"
+            >
+                Browse courses <FontAwesomeIcon icon={faArrowRight} size="sm" />
             </a>
           </div>
         </div>

@@ -166,7 +166,11 @@ export default function ReadPageClient({ initialData, techData, everythingData }
             animate={{ y: [0, 10, 0] }}
             style={{ minHeight: '3rem' }} // reserve vertical space
             transition={{ repeat: Infinity, duration: 2 }}
-            tabIndex={0}
+            onClick={(e) => {
+              e.preventDefault();
+              document.getElementById("posts")?.scrollIntoView({ behavior: "smooth" });
+            }}
+            aria-label="Scroll to posts"
           >
             <span className="text-base sm:text-sm tracking-widest uppercase">read</span>
             <span className="text-base sm:text-base"><FontAwesomeIcon icon={faLongArrowDown} size="sm" /></span>
