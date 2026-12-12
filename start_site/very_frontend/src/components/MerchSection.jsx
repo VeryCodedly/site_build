@@ -120,7 +120,7 @@ export default function MerchSection() {
                   // height={200}
                   fill
                   // className="mx-auto object-contain object-center"
-                  className="object-contain object-center brightness-110 saturate-150 contrast-100"
+                  className="object-contain object-center brightness-110 saturate-130 contrast-100"
                   quality={100}
                   loading="eager"
                   sizes="(max-width: 768px) 90vw, (max-width: 1200px) 60vw, 40vw"

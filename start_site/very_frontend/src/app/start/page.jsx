@@ -117,21 +117,27 @@ export default function StartPage() {
           </div>
 
           <div className="grid md:grid-cols-3 gap-5">
-            <Path
-              title="Frontend Path"
-              steps={["HTML", "CSS", "JS", "React", "Git"]}
-              start="/learn/#courses"
-            />
-            <Path
-              title="Backend Path"
-              steps={["Python", "APIs", "System Design", "Git"]}
-              start="/learn/#courses"
-            />
-            <Path
-              title="Full Stack Path"
-              steps={["HTML", "CSS", "JS", "React", "Python", "Git"]}
-              start="/learn/#courses"
-            />
+            <Link href={"/learn/html-beginner-tutorial"}>
+              <Path
+                title="Frontend Path"
+                steps={["HTML", "CSS", "JS", "React", "Git"]}
+                start="/learn/#courses"
+              />
+            </Link>
+            <Link href={"/learn/python-programming-foundations"}>
+              <Path
+                title="Backend Path"
+                steps={["Python", "APIs", "System Design", "Git"]}
+                start="/learn/#courses"
+              />
+            </Link>
+            <Link href={"/learn/html-beginner-tutorial"}>
+              <Path
+                title="Full Stack Path"
+                steps={["HTML", "CSS", "JS", "React", "Python", "Git"]}
+                start="/learn/#courses"
+              />
+            </Link>
           </div>
         </section>
 
@@ -450,7 +456,7 @@ function GuideLink({ href, children }) {
   );
 }
 
-function Path({ title, steps, start }) {
+function Path({ title, steps }) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 30 }}
@@ -466,13 +472,10 @@ function Path({ title, steps, start }) {
           </span>
         ))}
       </div>
-      <Link
-        href={start}
-        className="group flex items-center gap-2 text-lime-400 text-sm group-hover:text-white group-active:text-white transition-colors"
-      >
+      <div className="group flex items-center gap-2 text-lime-400 text-sm group-hover:text-white group-active:text-white transition-colors">
         Start here
         <FontAwesomeIcon icon={faArrowRight} className="text-xs group-active:translate-x-1 transition-transform" />
-      </Link>
+      </div>
     </motion.div>
   );
 }

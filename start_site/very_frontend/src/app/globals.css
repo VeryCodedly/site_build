@@ -114,7 +114,7 @@ a, a *, button, button *, [role="button"], [role="button"] *, label, input, sele
 
 @layer base {
   html {
-    scroll-behavior: smooth;
+    /* scroll-behavior: smooth; */
     font-size: 100%;             /* rem-based scaling */
   }
 

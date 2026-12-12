@@ -15,9 +15,9 @@ const socials = [
   { icon: faEnvelope, link: "https://verycodedly.substack.com", name: "Substack" },
   { icon: faDev, link: "https://dev.to/verycodedly", name: "Dev.to" },
   { icon: faLinkedin, link: "https://linkedin.com/in/verycodedly", name: "LinkedIn" },
-  { icon: faTwitter, link: "https://x.com/verycodedly", name: "Twitter" },
   { icon: faDiscord, link: "https://discord.gg/53wVsqEcbE", name: "Discord" },
   { icon: faThreads, link: "https://threads.com/@verycodedly", name: "Threads" },
+  { icon: faTwitter, link: "https://x.com/verycodedly", name: "Twitter" },
 ];
 
 export default function Footer() {

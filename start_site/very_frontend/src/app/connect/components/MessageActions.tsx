@@ -96,7 +96,7 @@ export default function MessageActions({ messageId, onUpdate }: Props) {
             <>
                 <div className="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm" onClick={close} />
                 <div className="fixed inset-0 z-50 flex items-center justify-center px-4">
-                    <div ref={menuRef} className="flex flex-col items-center justify-center gap-2 mt-2 text-base sm:text-lg text-gray-400/90 racking-tighter">
+                    <div ref={menuRef} className="flex flex-col items-center justify-center gap-2 mt-2 text-base sm:text-xl xl:text-2xl text-gray-400/90 tracking-tighter">
                         <FontAwesomeIcon icon={faCheckCircle} className="text-lime-400" />
                         Thank you. <p>You helped moderate today&apos;s room.</p>
                     </div>
@@ -110,12 +110,12 @@ export default function MessageActions({ messageId, onUpdate }: Props) {
                 <div className="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm" onClick={close} />
                 <div className="fixed inset-0 z-50 flex items-center justify-center px-4">
                     <div ref={menuRef} className="flex flex-col items-center gap-6 mt-2">
-                        <p className="text-base sm:text-lg text-gray-300/90">
+                        <p className="text-xl xl:text-2xl text-gray-300/90">
                             {confirm === "bury"
                                 ? "Bury this comment?"
                                 : "Is this off topic?"}
                         </p>
-                        <div className="flex gap-5 justify-center text-base sm:text-lg">
+                        <div className="flex gap-5 justify-center text-xl xl:text-2xl">
                             <button
                                 onClick={() => submit(confirm)}
                                 className="hover:text-pink-800/90 active:text-pink-800/90 text-gray-300/90 transition tracking-tight"
@@ -142,7 +142,7 @@ export default function MessageActions({ messageId, onUpdate }: Props) {
             <>
                 <div className="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm" onClick={close} />
                 <div className="fixed inset-0 z-50 flex items-center justify-center px-4">
-                    <div className="mt-2 flex text-base sm:text-lg group">
+                    <div className="mt-2 flex text-xl xl:text-2xl group">
                         <div ref={menuRef} className="flex gap-6">
                             <button
                                 onClick={() => setConfirm("off_topic")}
