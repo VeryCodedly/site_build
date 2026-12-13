@@ -34,11 +34,11 @@ const items = [
     alt: "cool-person-alert",
     name: "Cool person alert",
   },
-  {
-    image: "/merch/oversized-tee.png",
-    alt: "oversized-tee",
-    name: "Oversized Tee",
-  },
+  // {
+  //   image: "/merch/oversized-tee.png",
+  //   alt: "oversized-tee",
+  //   name: "Oversized Tee",
+  // },
   {
     image: "/merch/bottle-lime.png",
     alt: "active-bottle-lime",
